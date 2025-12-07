@@ -1,0 +1,17 @@
+{
+  "expo": {
+    "scheme": "acme",
+    "web": {
+      "bundler": "metro"
+    },
+    "plugins": [
+      "expo-router"
+    ],
+    "name": "GolfGamblers",
+    "slug": "GolfGamblers",
+    "icon": "./app/pictures/icon.png",
+    "splash": {
+      "image": "./app/pictures/icon.png"
+    }
+  }
+}
